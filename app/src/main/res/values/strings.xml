@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Compose Basic</string>
+    <string name="sample">ini adalah text fialed</string>
+    <string name="butoon_text">Gambar</string>
+    <string name="button_smile">makanan</string>
+    <string name="image_description">ini adalah gambar makanan</string>
+</resources>
